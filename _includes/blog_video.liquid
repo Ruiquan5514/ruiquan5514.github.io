@@ -1,0 +1,15 @@
+<video
+  class="d-block w-100 h-auto"
+  width="1280"
+  height="720"
+  controls
+  playsinline
+  preload="none"
+  {% if include.post.video_poster %}
+    poster="{{ include.post.video_poster | relative_url }}"
+  {% endif %}
+  aria-label="Video explaining {{ include.post.title | escape }}"
+>
+  <source src="{{ include.post.video | relative_url }}" type="video/mp4">
+  <a href="{{ include.post.video | relative_url }}">Open the video (MP4)</a>
+</video>

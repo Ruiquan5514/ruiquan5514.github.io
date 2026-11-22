@@ -62,19 +62,19 @@ _styles: |
 ---
 
 <div class="course-resources">
-  <p><a href="/teaching/">All courses</a></p>
+  <p><a href="/teaching/">All Courses</a></p>
 
-  <nav class="course-navigation" aria-label="Course resources">
+  <nav class="course-navigation" aria-label="Course Resources">
     <a href="#lecture-video">Video</a>
-    <a href="#visualizations">Interactive visualizations</a>
+    <a href="#visualizations">Interactive Visualizations</a>
   </nav>
 
   <section id="lecture-video" aria-labelledby="lecture-title">
-    <h2 id="lecture-title">RL in the wild</h2>
+    <h2 id="lecture-title">RL in the Wild</h2>
     <div class="course-video">
       <iframe
         src="https://www.youtube-nocookie.com/embed/aL9yREqsO20"
-        title="RL in the wild — Ruiquan Huang"
+        title="RL in the Wild — Ruiquan Huang"
         width="960"
         height="540"
         loading="lazy"
@@ -87,7 +87,7 @@ _styles: |
   </section>
 
   <section id="visualizations" aria-labelledby="visualizations-title">
-    <h2 id="visualizations-title">Interactive visualizations</h2>
+    <h2 id="visualizations-title">Interactive Visualizations</h2>
 
     <div class="course-demo-grid">
       <a class="course-demo" href="https://ruiquan5514.github.io/CS667-585-RL/">

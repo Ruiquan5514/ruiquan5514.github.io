@@ -1,8 +1,8 @@
 ---
 layout: profiles
 permalink: /people/
-title: people
-description: members of our group
+title: People
+description: Members of our group
 nav: true
 nav_order: 4
 
