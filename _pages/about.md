@@ -29,4 +29,4 @@ Hi there, my name is Ruiquan Huang (pronounced _Ray-chwen Hwang_, you are also w
 
 My research interests lie broadly in Machine Learning (ML) and Artificial Intelligence (AI), with a particular focus on deep learning, reinforcement learning, and the trustworthiness of ML/AI systems.
 
-I’m looking for highly motivated PhD students to join our research group. Prospective students with a strong mathematical background and/or extensive programming experience are encouraged to apply. If interested, please contact me by email with a resume, preferably including grades for math/cs/physics courses.
+I am particularly interested in understanding why gradient-based training works for deep neural networks and in developing reinforcement learning algorithms that are both sample- and computationally efficient. My research in reinforcement learning includes offline and hybrid learning, robust decision-making, and provably efficient methods. I discuss some of the questions and papers that shape my thinking in my [blog](/blog/).
