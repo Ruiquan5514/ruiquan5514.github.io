@@ -62,6 +62,9 @@ ninja.data = [{
           section: "News",},{id: "news-two-papers-have-been-accepted-to-neurips-2026-temporal-gradient-inversion-and-flow-matching-for-offline-rl-with-discrete-actions",
           title: 'Two papers have been accepted to NeurIPS 2026: Temporal Gradient Inversion and Flow...',
           description: "",
+          section: "News",},{id: "news-three-papers-have-been-accepted-to-iclr-2027-near-optimal-pac-learning-for-low-rank-mdps-paragen-bench-a-benchmark-for-neural-network-parameter-generation-and-stage-scaling-task-specific-lora-generation-from-few-shot-examples-the-low-rank-mdp-paper-is-now-available-on-arxiv",
+          title: 'Three papers have been accepted to ICLR 2027: Near-optimal PAC Learning for Low-rank...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
