@@ -5,7 +5,7 @@ title: People
 description: Members of our group
 nav: true
 nav_order: 4
-profiles: [{align: right, image: prof_pic.jpg, image_circular: false}]
+profiles: [{ align: right, image: prof_pic.jpg, image_circular: false }]
 ---
 
 <style>.post article > .profile { max-width: 140px; }</style>
