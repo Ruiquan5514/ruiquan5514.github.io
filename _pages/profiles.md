@@ -5,14 +5,17 @@ title: People
 description: Members of our group
 nav: true
 nav_order: 4
-
-profiles:
-  # if you want to include more than one profile, just replicate the following block
-  # and create one content file for each profile inside _pages/
-  - align: right
-    image: prof_pic.jpg
-    content: about_me.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <p></p>
+profiles: [{align: right, image: prof_pic.jpg, image_circular: false}]
 ---
+
+<style>.post article > .profile { max-width: 140px; }</style>
+
+Ruiquan Huang
+
+<div style="clear: both;"></div>
+
+## PhD Students
+
+- Sajid Ahmed
+- Jiawen Cheng
+- Wan Tang
